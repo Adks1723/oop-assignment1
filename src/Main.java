@@ -4,11 +4,11 @@ public class Main {
         System.out.println("Empty team:");
         team.printAll();
 
-        FootballPlayer first = new FootballPlayer("Alex", 10, 5000);
-        FootballPlayer second = new FootballPlayer("Daniyar", 7);
+        FootballPlayer first = new FootballPlayer("Adilet", 10, 5000);
+        FootballPlayer second = new FootballPlayer("Abylai", 7);
 
-        System.out.println("Added Alex: " + team.add(first));
-        System.out.println("Added Daniyar: " + team.add(second));
+        System.out.println("Added Adilet: " + team.add(first));
+        System.out.println("Added Abylai: " + team.add(second));
         System.out.println("Added to full team: " + team.add(new FootballPlayer("Max", 1)));
 
         second.setCost(3000);

@@ -1,6 +1,6 @@
 public class FootballPlayerTest {
     public static void main(String[] args) {
-        FootballPlayer p = new FootballPlayer("Alex", 10, 1000);
+        FootballPlayer p = new FootballPlayer("Adilet", 10, 1000);
         check("cost is saved", p.getCost() == 1000);
         p.increaseCost(50);
         check("cost increases by 50%", p.getCost() == 1500);
